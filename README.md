@@ -22,7 +22,7 @@
 Cerium lets you click any element on a web page and copy it as a React component, HTML + CSS, or Tailwind. It copies what the browser rendered (computed styles turned into clean classes), so it is a quick starting point rather than the site's original source.
 
 <div align="center">
-  <img src="assets/demo.gif" alt="Cerium demo" width="720" />
+  <img src="assets/cerium-demo.gif" alt="Cerium demo" width="720" />
 </div>
 
 ## Features
